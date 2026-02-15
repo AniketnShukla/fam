@@ -1,0 +1,101 @@
+@import "tailwindcss";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI",
+      Roboto, "Helvetica Neue", Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+    color: #0f172a;
+  }
+
+  body {
+    background-color: #fff1f4;
+  }
+
+  h1 {
+    font-size: 2.25rem;
+    font-weight: 600;
+  }
+
+  h2 {
+    font-size: 1.5rem;
+    font-weight: 600;
+  }
+}
+
+
+/* ---- COLOR FOUNDATION ---- */
+
+:root {
+  --background: #fff1f4;       /* soft warm pink */
+  --foreground: #0f172a;       /* strong near-black */
+  --card-bg: #ffffff;
+  --border-soft: #fbcfe8;      /* rose-200 */
+}
+
+/* ---- TYPOGRAPHY FOUNDATION ---- */
+
+html {
+  font-size: 16px;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI",
+    Roboto, "Helvetica Neue", Arial, sans-serif;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* ---- HEADINGS ---- */
+
+h1, h2, h3, h4 {
+  letter-spacing: -0.02em;
+}
+
+/* ---- CARD DEFAULT STYLE ---- */
+
+.card {
+  background: var(--card-bg);
+  border-radius: 1rem;
+  border: 1px solid var(--border-soft);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.04);
+}
+
+/* ---- INPUTS ---- */
+
+input,
+textarea,
+select {
+  background: white;
+  border-radius: 0.75rem;
+  border: 1px solid #e5e7eb;
+  padding: 0.75rem;
+  transition: all 0.2s ease;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  outline: none;
+  border-color: #f43f5e;  /* rose-500 */
+  box-shadow: 0 0 0 3px rgba(244, 63, 94, 0.15);
+}
+
+/* ---- BUTTON BASE ---- */
+
+button {
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+/* ---- DARK MODE (Disabled For Now) ---- */
+/* Remove for family clarity; can re-enable later */
